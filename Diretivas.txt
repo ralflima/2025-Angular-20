@@ -1,0 +1,49 @@
+O que são diretivas no Angular?
+
+Diretivas no Angular são instruções que permitem manipular o 
+comportamento e a aparência de elementos no DOM de forma declarativa.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Diretivas depreciadas a partir da versão 20:
+*ngIf
+*ngFor
+[ngSwitch]
+
+*Observação: Essas diretivas serão removidas definitivamente na versão 22.
+
+
+Diretivas mantidas:
+[(ngModel)]
+[ngClass]
+[ngStyle]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

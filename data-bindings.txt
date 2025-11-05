@@ -1,0 +1,22 @@
+No Angular, os data-bindings são formas de sincronizar dados entre a 
+lógica da aplicação (TypeScript) e a interface (HTML). 
+
+Eles permitem que você conecte o template (view) ao componente (controller).
+
+----------------------------------------------------------------
+
+1. Interpolation (Interpolação)
+{{5+5}}
+
+2. Property Binding (Ligação de Propriedade)
+<img [src]="imagemUrl">
+
+3. Event Binding (Ligação de Evento)
+<button (click)="salvar()">Salvar</button>
+
+4. Two-Way Binding (Ligação Bidirecional)
+<input [(ngModel)]="nome">
+
+
+
+

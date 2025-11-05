@@ -1,0 +1,24 @@
+Nosso projeto terá as seguintes funcionalidades:
+    1. Cadastrar: nome, idade e cidade.
+    2. Selecionar: exibir o nome, idade e a cidade em uma tabela.
+    3. Alterar: possibilidade de alteração do nome, idade e cidade.
+    4. Remover: remoção de registros.
+    5. Cancelar: cancelar as ações de alteração e remoção.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
